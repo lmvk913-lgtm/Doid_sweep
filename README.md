@@ -41,7 +41,7 @@ DroidSweep leverages **ADB shell privileges** (`pm trim-caches`), which works re
 
 ```bash
 # 1. Clone the repository
-git clone [https://github.com/](https://github.com/)<your-username>/droid-sweep.git
+git clone [https://github.com/](https://github.com/)lmvk913-lgtm/droid-sweep.git
 cd droid-sweep
 
 # 2. Create a virtual environment (recommended)
